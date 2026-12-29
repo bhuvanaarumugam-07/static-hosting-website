@@ -4,7 +4,6 @@ const multer = require("multer");
 const AdmZip = require("adm-zip");
 const fs = require("fs");
 const path = require("path");
-const cors = require("cors");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -19,7 +18,7 @@ const DATABASE = path.join(ROOT, "sites.json");
     fs.mkdirSync(dir, { recursive: true })
 );
 
-app.use(cors());
+app.use(cors({origin:"https:bhuvanaarumugam-07.github.io"}));
 app.use(express.json());
 app.use(express.static(PUBLIC));
 
