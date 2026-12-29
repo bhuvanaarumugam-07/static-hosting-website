@@ -1,9 +1,10 @@
+const crypto = require("crypto");
 const express = require("express");
 const multer = require("multer");
 const AdmZip = require("adm-zip");
 const fs = require("fs");
 const path = require("path");
-const crypto = require("crypto");
+const cors = require("cors");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -18,6 +19,7 @@ const DATABASE = path.join(ROOT, "sites.json");
     fs.mkdirSync(dir, { recursive: true })
 );
 
+app.use(cors());
 app.use(express.json());
 app.use(express.static(PUBLIC));
 
