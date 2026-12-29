@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static Website Hosting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Static Website Hosting</h1>
+        <p>Upload and Host Your Website Easily</p>
+    </header>
+
+    <main>
+        <section class="upload-card">
+            <h2>Upload Your Website</h2>
+            <p>Select your website ZIP file</p>
+
+            <input
+                type="file"
+                id="websiteFile"
+                accept=".zip,application/zip"
+            >
+
+            <button id="uploadButton" onclick="uploadWebsite()">
+                Upload Website
+            </button>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="sites-section">
+            <h2>Hosted Websites</h2>
+
+            <button onclick="loadSites()" class="refresh-button">
+                Refresh List
+            </button>
+
+            <div id="sitesList">
+                Loading websites...
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Static Website Hosting System | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
